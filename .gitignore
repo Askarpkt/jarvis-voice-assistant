@@ -1,0 +1,26 @@
+# Секреты и личные данные
+jarvis_secrets.env
+*.session
+.env
+jarvis_voiceprint.json
+jarvis_tasks.json
+jarvis_tasks.json.lock
+*_state.json
+weather_cache.json
+jarvis_apps.json
+
+# Логи и служебное
+*.log
+*.flag
+jarvis_err.txt
+lid_backup.txt
+ai_work/
+snapshots/
+voice_samples/
+__pycache__/
+*.bak*
+
+# Модели и окружения (скачиваются отдельно)
+models/
+python312/
+.venv*/

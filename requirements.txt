@@ -1,0 +1,8 @@
+faster-whisper
+vosk
+sounddevice
+numpy
+scipy
+torch
+num2words
+piper-tts
